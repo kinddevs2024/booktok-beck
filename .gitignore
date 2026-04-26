@@ -1,0 +1,14 @@
+﻿node_modules
+.env
+.env.local
+.DS_Store
+coverage
+logs
+npm-debug.log*
+
+/tmp/uploads/raw/*
+!/tmp/uploads/raw/.gitkeep
+/tmp/audio/*
+!/tmp/audio/.gitkeep
+
+/dist
